@@ -1,0 +1,2 @@
+# Mail_affirmativeresponse
+メールサポート研修_クッション言葉・あいづち
